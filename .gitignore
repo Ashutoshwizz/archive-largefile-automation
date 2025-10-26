@@ -1,0 +1,12 @@
+# this is for leaving those files that arent important
+
+# Ignore everything
+*
+
+# Track only specific files
+!.gitignore
+!archive_big_files.sh
+!dummyspace.sh
+!archive_log.tx
+!README.md
+
